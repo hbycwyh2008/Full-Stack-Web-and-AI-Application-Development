@@ -25,6 +25,7 @@ Use [foundation-path.md](foundation-path.md) if the schedule, reading access, or
 - [AI Literacy Checklist](../../04_Assessment/AI_Literacy_Checklist.md): foundation gate and optional extension outcomes.
 - [Bilingual course poster](../../08_Public_Documents/AI_Literacy_Full_Stack_Bilingual_Poster.pptx).
 - [Required reading map](required-reading-map.md) and lessons 21–24 retain an earlier twelve-meeting selected-passage design. Treat them as archived planning material; they are not cumulative requirements for the current route.
+- [AI Book Reading Assessment — Student Copy](../../04_Assessment/AI_Reading_Assessment_Student.pdf) and [Teacher Key](../../04_Assessment/AI_Reading_Assessment_Teacher_Key.pdf): the 100-point book assessment and scoring guide.
 - [Book-based learning log](learning-log-template.md) may be reused for claim, evidence, reflection, and questions.
 
 ## Teaching Principles

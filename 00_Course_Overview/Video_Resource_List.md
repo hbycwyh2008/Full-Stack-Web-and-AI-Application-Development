@@ -1,6 +1,6 @@
 # Learning Resources — Current Full Stack Path
 
-Current decisions: [Current Teaching Plan](Current_Teaching_Plan.md). Select short segments and pair them with practice, independent rebuild and evidence. Do not require completion of every linked course. Programming course pages checked on 2026-11-09.
+Current decisions: [Current Teaching Plan](Current_Teaching_Plan.md). Select short segments and pair them with practice, independent rebuild and evidence. Do not require completion of every linked course. Programming course pages checked on 2026-12-05.
 
 ## HCI Theory and Evaluation
 
@@ -35,9 +35,7 @@ Assessment: [Figma Skills Quiz + Practical](../04_Assessment/Figma_Skills_Quiz_a
 |---|---|---|
 | 1 | [Scrimba: Learn HTML and CSS](https://www.coursera.org/learn/learn-html-and-css) | Beginner foundation: HTML structure, CSS styling, layout, and responsive design. |
 | 2 | [Scrimba: Learn JavaScript](https://www.coursera.org/learn/learn-javascript) | Beginner programming: variables, data types, functions, conditions, loops, arrays, DOM, and events. |
-| 3 | [Build Websites with Figma, HTML, and CSS (From Figma to Code)](https://www.coursera.org/learn/from-figma-to-code) | Apply the foundations to translate Figma mockups into responsive web pages; use as the design-to-code project after basic HTML/CSS and JavaScript practice. |
-
-Required sequence: HTML/CSS foundations → JavaScript fundamentals → selected Figma-to-code projects. The detailed sequence and evidence are in the [programming foundations path](../02_Class_Missions/05-javascript-interaction/programming-foundations-path.md).
+Required sequence: HTML/CSS (M1–M4) → JavaScript (M1–M3). Students apply the skills to their own tested Figma prototypes. After JavaScript, continue with the Python problem set based on *Learn to Code by Solving Problems*. See the [programming foundations path](../02_Class_Missions/05-javascript-interaction/programming-foundations-path.md) for the selected scope and the [Python exercise checklist](https://github.com/hbycwyh2008/Advanced-CS-Data-Structures-and-Algorithms/blob/main/Practice/Learn-to-Code-by-Solving-Problems.md).
 
 undation
 
@@ -49,7 +47,7 @@ The older twelve-meeting reading map is optional depth. Existing AI for Everyone
 
 ## Scope Boundary
 
-The current programming route stops at browser-based HTML, CSS, JavaScript, and Figma-to-code practice. Advanced frameworks and backend technologies are not required.
+The browser-programming stage covers foundational HTML/CSS and JavaScript, applied to students' own Figma designs. The next programming step is the selected Python problem practice based on *Learn to Code by Solving Problems*.
 
 ---
 

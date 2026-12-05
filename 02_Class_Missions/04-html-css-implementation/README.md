@@ -13,9 +13,8 @@ Students translate the Figma system into semantic, accessible, responsive web st
 
 A responsive static implementation of the tested Figma design with semantic markup and documented design QA.
 
-## Coursera Resources
+## Coursera Resource
 
-1. [Scrimba: Learn HTML and CSS](https://www.coursera.org/learn/learn-html-and-css) provides beginner HTML/CSS instruction.
-2. [Build Websites with Figma, HTML, and CSS (From Figma to Code)](https://www.coursera.org/learn/from-figma-to-code) applies those skills to Figma mockups. Use it after students have the basic HTML/CSS skills needed to work independently.
+[Scrimba: Learn HTML and CSS](https://www.coursera.org/learn/learn-html-and-css) provides the HTML/CSS foundation. The selected modules and JavaScript sequence are in the [programming foundations path](../05-javascript-interaction/programming-foundations-path.md).
 
-Keep the student's tested Figma design as the implementation task. See the [programming foundations path](../05-javascript-interaction/programming-foundations-path.md) for the full sequence.
+Students use their own tested Figma design as the implementation task.

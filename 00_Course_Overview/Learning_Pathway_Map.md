@@ -5,7 +5,7 @@ Design · Build · Test · Publish
 
 A browser-based, project-driven computer science course — the **G8** band in the [CS Curriculum Pathway (G6–12) poster](../08_Public_Documents/posters/cs-curriculum-pathway-g6-12.png).
 
-Current planning entry: [Current Teaching Plan](Current_Teaching_Plan.md). It supplies Figma skill checks, Skill Board evaluation practice, the Scrimba and Figma-to-Code programming route, and the current AI literacy plan.
+Current planning entry: [Current Teaching Plan](Current_Teaching_Plan.md). It supplies Figma skill checks, Skill Board evaluation practice, the selected Scrimba foundation modules, the Python worked-example sequence, and the current AI literacy plan.
 
 ## The Learning Journey
 
@@ -80,8 +80,8 @@ Discover      00–01  CS orientation + course loop
 Design        08     alternatives
               09–11  Figma + skill labs + Skill Board and own-project evaluation
 
-Build         12–15  HTML / CSS; Figma-to-code project
-              16–20  JavaScript fundamentals + browser interaction (practice as needed)
+Build         Programming block: HTML/CSS (2 × 90 min) → JavaScript (3 × 90 min)
+              After these five sessions: all remaining programming sessions use Python worked examples from Learn to Code by Solving Problems.
 
 Collaborate   GitHub Foundations unit (Docs/Skills + commits/history)
               (ongoing during Build / Create: issues / branches / PRs as needed)
@@ -94,7 +94,7 @@ Create        27–32  Capstone: interactive site / browser game
 AI Literacy   21–24  six-theme Mitchell foundation block
               (habits practiced throughout)
 
-Optional      Python / small AI-application extensions
+Optional      Small AI-application extensions
 ```
 
 ## AP CSP Bridge
@@ -103,4 +103,4 @@ Early classes include a short discovery activity using the AP CSP CED. This cour
 
 ## Priority Rule
 
-If time is limited, preserve the six-stage journey, GitHub collaboration, HCI/Figma, JavaScript fundamentals, AI literacy, testing evidence, and the published Create project. Cut optional frameworks and extensions first.
+If time is limited, preserve the six-stage journey, GitHub collaboration, HCI/Figma, the five-session HTML/CSS and JavaScript foundation, Python worked examples, AI literacy, testing evidence, and the published Create project. Cut optional frameworks and extensions first.

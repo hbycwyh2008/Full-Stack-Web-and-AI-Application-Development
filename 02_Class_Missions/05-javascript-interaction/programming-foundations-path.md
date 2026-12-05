@@ -1,6 +1,6 @@
-# Browser Programming and Figma-to-Code Path
+# Browser Programming and Python Problem-Solving Path
 
-**Stage:** after students have a tested Figma prototype. HTML/CSS provide just enough foundation to build the interface; the main programming focus is JavaScript fundamentals and problem solving. Algorithms and data structures continue in Python.
+**Stage:** after students have a tested Figma prototype. Learn only the browser foundations needed to build it; keep the main programming emphasis on JavaScript fundamentals and problem solving. Continue with Python through our selected problem set.
 
 ## Coursera modules to use
 
@@ -20,25 +20,24 @@
 | M1 — Build Your First Web App | Variables, values, strings, functions, button events, DOM and debugging |
 | M2 — Test Your Skills | Practice variables, strings, functions and simple interaction |
 | M3 — Build a Game | Conditions, Boolean logic, arrays, loops, functions, random values and objects |
-| M4 — Test Your Skills | Practice conditions, arrays, loops, objects and functions |
-| M5 — Build a Browser Extension | Selected lessons: `addEventListener`, inputs, arrays, loops, rendering a list in the DOM, template strings, and function parameters |
-| M6 — Test Your Skills | Selected challenges for arrays, events and rendering |
 
-### 3. [Build Websites with Figma, HTML, and CSS — From Figma to Code](https://www.coursera.org/learn/from-figma-to-code)
+## Python problem-solving continuation
 
-| Coursera module | Use |
-|---|---|
-| M1 — Welcome & First Project: Simple Card | First design-to-code build and use of Figma files |
-| M2 — Simple Landing Page | Build and compare mobile and desktop layouts |
-| M3 — Data Analytics Dashboard | Practice a data-rich layout and a small JavaScript interaction |
+After JavaScript foundations, students continue with our selected Python exercises based on Daniel Zingaro's *[Learn to Code by Solving Problems: A Python Programming Primer](https://www.danielzingaro.com/ltc/)*.
 
-Teach additional CSS layout techniques in context while students complete the selected design-to-code projects. After guided practice, students implement a screen from their own tested Figma prototype. They submit their first attempt before viewing the instructor walkthrough, then test at different viewport sizes, revise, and explain their HTML, CSS and JavaScript.
+- [Open the Python exercise checklist](https://github.com/hbycwyh2008/Advanced-CS-Data-Structures-and-Algorithms/blob/main/Practice/Learn-to-Code-by-Solving-Problems.md)
+- Use the book's problem-first sequence to build Python fluency, functions, data structures and algorithmic problem-solving.
+- Students apply the class problem-solving process to each assigned task: define the input/output, plan a solution, implement it, test it, iterate and reflect.
+
+## Apply the browser foundations
+
+Students build a selected screen from their own tested Figma prototype, add a small JavaScript interaction, test the page at different viewport sizes, revise from evidence, and explain their HTML, CSS and JavaScript.
 
 ## In-class sequence
 
 1. Build a simple static page with HTML and CSS.
 2. Learn JavaScript fundamentals and implement one browser interaction at a time.
-3. Convert selected Figma examples into responsive pages.
-4. Apply the same process to each student’s own prototype and document testing and revision.
+3. Apply the browser skills to each student's own Figma prototype.
+4. Continue algorithmic problem solving in Python through the assigned exercise sequence.
 
-The module numbers and titles follow the Coursera course outlines checked on 2026-12-05.
+The Coursera module numbers and titles follow the course outlines checked on 2026-12-05.

@@ -10,7 +10,7 @@ Students learn computer science by making real software for real users—moving 
 
 ## Current Teaching Plan
 
-[2026-11-09 teaching plan / 当前教学安排](00_Course_Overview/Current_Teaching_Plan.md): selected Coursera Figma + skill assessment, two evaluation methods + Skill Board, Scrimba HTML/CSS and JavaScript, Figma-to-code practice, and the eight-meeting AI book seminar. This is the current planning entry point; older phase numbers are retained as lesson identifiers.
+[2026-11-09 teaching plan / 当前教学安排](00_Course_Overview/Current_Teaching_Plan.md): selected Coursera Figma + skill assessment, two evaluation methods + Skill Board, Scrimba HTML/CSS and JavaScript foundations, student-designed web implementation, Python practice based on *Learn to Code by Solving Problems*, and the eight-meeting AI book seminar. This is the current planning entry point; older phase numbers are retained as lesson identifiers.
 
 ## The Learning Journey
 
@@ -72,7 +72,7 @@ By the end of the course, each student has:
 |---|---:|---|
 | Discover / Ideate | 00–01, 05–08 | CS orientation + HCI research, bias checks, evidence synthesis, brainstorming |
 | Prototype / Design | 09–11 + skill labs | Selected Coursera Figma → skill Quiz/practical → Skill Board practice → evaluate own prototype → iterate/retest |
-| Build | 12–20 | Scrimba HTML/CSS → JavaScript; apply through From Figma to Code |
+| Build | 12–20 | Scrimba HTML/CSS → JavaScript; implement a selected screen from the student's tested Figma prototype |
 | Collaborate | Foundations unit | GitHub Docs/Skills + commits / history evidence |
 | Test | 25–26 | Usability, QA, evidence & iteration |
 | Create | 27–32 | Capstone: interactive website |
@@ -93,7 +93,7 @@ See [02_Class_Missions/shared/classroom-flow.md](02_Class_Missions/shared/classr
 
 *We learn. Practice. Rebuild. Share.*
 
-Programming sequence: [Scrimba HTML/CSS → JavaScript → Figma-to-Code](02_Class_Missions/05-javascript-interaction/programming-foundations-path.md).
+Programming sequence: [HTML/CSS M1–M4 → JavaScript M1–M3 → Python practice based on *Learn to Code by Solving Problems*](02_Class_Missions/05-javascript-interaction/programming-foundations-path.md).
 
 ## AP CSP Relationship
 

@@ -39,17 +39,16 @@
 
 对于同一批第一次使用 Skill Board 的参与者，先测试再做原则检查；提前检查过界面的同学可以主持或观察，由尚未接触界面的人参加首次使用测试。不要为了顺序要求耽误修复学生自己原型的明显故障。
 
-## 4. ## 4. 网页编程：Coursera 上的 Scrimba 与 Figma-to-Code
+## 4. 网页编程：Scrimba 基础与 Python 题目练习
 
-按以下顺序使用三门课程：
+网页编程前置阶段使用两门 Coursera 课程：
 
-1. [Scrimba：Learn HTML and CSS](https://www.coursera.org/learn/learn-html-and-css)——入门学习 HTML 结构、CSS 样式和响应式网页基础。
-2. [Scrimba：Learn JavaScript](https://www.coursera.org/learn/learn-javascript)——学习变量、函数、条件、循环、数组、DOM 和事件，制作交互页面。
-3. [Build Websites with Figma, HTML, and CSS（From Figma to Code）](https://www.coursera.org/learn/from-figma-to-code)——把已有 Figma 设计转成网页，作为设计到代码的综合练习。先完成 HTML/CSS 和 JavaScript 基础，再做本课程的项目。
+1. [Scrimba：Learn HTML and CSS](https://www.coursera.org/learn/learn-html-and-css)：M1–M4，学习基础 HTML 与 CSS。
+2. [Scrimba：Learn JavaScript](https://www.coursera.org/learn/learn-javascript)：M1–M3，学习 JavaScript 基础和浏览器交互。
 
-课程不是要求刷完整个前端或全栈职业路径。当前必修范围为 HTML、CSS、JavaScript 和网页交互；本阶段集中学习浏览器端的网页基础与交互，不延伸到进阶框架或后端开发。
+学生将技能应用于自己的 Figma 原型。完成 JavaScript 基础后，转入我们整理的 Python 题目练习，以 Daniel Zingaro 的 [Learn to Code by Solving Problems](https://www.danielzingaro.com/ltc/) 为主线。题目清单见 [Python exercise checklist](https://github.com/hbycwyh2008/Advanced-CS-Data-Structures-and-Algorithms/blob/main/Practice/Learn-to-Code-by-Solving-Problems.md)。
 
-具体模块选择、先修顺序和学生交付见[编程基础与 Figma-to-Code 学习路径](../02_Class_Missions/05-javascript-interaction/programming-foundations-path.md)。
+本阶段聚焦编程基础与解题，不扩展到进阶前端框架或后端开发。具体课程模块和顺序见[编程基础与 Python 练习路径](../02_Class_Missions/05-javascript-interaction/programming-foundations-path.md)。
 
 AI 素养：读书研讨、分组教学与综合展示
 

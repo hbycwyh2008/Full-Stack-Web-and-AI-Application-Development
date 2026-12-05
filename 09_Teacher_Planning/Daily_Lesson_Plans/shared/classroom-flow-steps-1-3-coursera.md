@@ -62,10 +62,10 @@ AI Literacy: one Mitchell passage (in class only)
 | **Discover** | **OMSCS CS6750** selected needfinding methods + class Bias Check | Georgia Tech OMSCS | https://omscs6750.gatech.edu/ · [EdStem 31962](https://edstem.org/us/courses/31962/lessons) | Needfinding → ask/observe → bias check → survey/sample check → evidence synthesis. |
 | **Design** | **Principles of UX/UI Design** — selected Modules **2–4** | Meta | https://www.coursera.org/learn/principles-of-ux-ui-design | Primary **student-facing** Figma/evaluation input: low-fi wireframe → evaluation → high-fi interactive prototype. |
 | **Design backbone** | **OMSCS CS6750** Lessons **3.4–3.7** + Unit 2 principles | Georgia Tech OMSCS | https://omscs6750.gatech.edu/ · EdStem 31962 | Teacher/conceptual backbone; preserve Alternatives → Prototyping → Evaluation → Iterate. L08 may use 3.4 directly. |
-| **Build** | Scrimba Learn HTML and CSS → Scrimba Learn JavaScript → Build Websites with Figma, HTML, and CSS | Scrimba | Coursera course pages listed in the [programming foundations path](../../../02_Class_Missions/05-javascript-interaction/programming-foundations-path.md) | Beginner foundations followed by selected design-to-code projects using students' own Figma work. |
+| **Build** | Scrimba Learn HTML and CSS → Scrimba Learn JavaScript | Scrimba | Coursera course pages and selected modules in the [programming foundations path](../../../02_Class_Missions/05-javascript-interaction/programming-foundations-path.md) | Learn the browser basics, then build a selected screen from each student's own tested Figma prototype. |
 | **Collaborate** | **Not Coursera** — GitHub official Docs + Skills + your YouTube warm-ups (see below) | GitHub | (links in Collaborate section) | Matches what you already wrote in Phase 0 / Git unit: official Hello World, Quickstart, Skills practice + short YouTube clips. |
 | **Test** | **Evaluating User Interfaces** | University of Minnesota | https://www.coursera.org/learn/ui-testing | Heuristics + usability testing with users—maps to Test stage HCI experiments and evidence. |
-| **Create** | Selected Build Websites with Figma, HTML, and CSS projects | Scrimba | https://www.coursera.org/learn/from-figma-to-code | Rebuild a selected screen from the student's Figma prototype as a responsive interactive website. |
+| **Create** | Student-designed interactive website | Full Stack course project | Students' tested Figma prototype | Rebuild a selected screen, add a JavaScript interaction, test it, and revise from evidence. |
 
 > Teacher note: Prefer **audit / preview / financial aid** access for classroom clips. Students are **not** required to earn Coursera certificates.
 
@@ -151,9 +151,8 @@ Write:
 
 1. [Scrimba: Learn HTML and CSS](https://www.coursera.org/learn/learn-html-and-css) — beginner HTML structure, CSS styling, layout, and responsive design.
 2. [Scrimba: Learn JavaScript](https://www.coursera.org/learn/learn-javascript) — beginner JavaScript, coding challenges, DOM, and browser interaction.
-3. [Build Websites with Figma, HTML, and CSS (From Figma to Code)](https://www.coursera.org/learn/from-figma-to-code) — apply the foundations to translate a Figma mockup into a responsive web page.
 
-Use the Scrimba courses for the foundations and selected From Figma to Code projects for application.
+Use Scrimba for the foundations, then apply the skills to students' own tested Figma prototypes.
 
 **Skill Warm-up task:** one short course segment and one idea to explain.
 
@@ -250,9 +249,9 @@ From the clip, list **2** things an evaluator looks for (e.g. confusing label, s
 
 ### F. Create — Interactive web project
 
-**Primary resource:** selected projects from [Build Websites with Figma, HTML, and CSS (From Figma to Code)](https://www.coursera.org/learn/from-figma-to-code), after the HTML/CSS and JavaScript foundations.
+**Primary task:** build a selected screen from the student's tested Figma design after the HTML/CSS and JavaScript foundations.
 
-Students rebuild a selected screen from their own tested Figma design, add a small JavaScript interaction, test it at different viewport sizes, and document one evidence-based revision.
+Students add a small JavaScript interaction, test at different viewport sizes, and document one evidence-based revision. The Python problem-solving continuation is listed in the [programming foundations path](../../../02_Class_Missions/05-javascript-interaction/programming-foundations-path.md).
 
 **Skill Warm-up task:** identify one pattern to rebuild: “listen for an event → update page state → show feedback.”
 
@@ -338,7 +337,7 @@ During class:
 | Outcome | Fed by Steps 1–3 when… |
 |---|---|
 | **Figma prototype** | CS6750 supplies prototyping/evaluation/iteration theory; Figma operations are taught just in time through guided practice |
-| **Published web project** | Build/Create warm-ups use Scrimba HTML/CSS/JavaScript and Figma-to-code patterns students later rebuild |
+| **Published web project** | Build/Create warm-ups use Scrimba HTML/CSS/JavaScript and students' own tested Figma prototypes |
 | **GitHub portfolio** | Collaborate warm-ups use Google Git/GitHub PR + review |
 | **HCI evidence** | Discover uses CS6750 needfinding + Bias Check; Design/Test use structured usability evidence and revision |
 

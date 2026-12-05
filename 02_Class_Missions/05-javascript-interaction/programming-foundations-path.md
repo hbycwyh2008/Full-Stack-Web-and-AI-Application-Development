@@ -1,6 +1,6 @@
 # Browser Programming and Python Problem-Solving Path
 
-**Stage:** after students have a tested Figma prototype. Learn only the browser foundations needed to build it; keep the main programming emphasis on JavaScript fundamentals and problem solving. Continue with Python through our selected problem set.
+**Stage:** after students have a tested Figma prototype. Use two 90-minute classes for HTML/CSS and three 90-minute classes for JavaScript. Use all remaining programming class time for Python, guiding students through the book's worked examples.
 
 ## Coursera modules to use
 
@@ -23,11 +23,11 @@
 
 ## Python problem-solving continuation
 
-After JavaScript foundations, students continue with our selected Python exercises based on Daniel Zingaro's *[Learn to Code by Solving Problems: A Python Programming Primer](https://www.danielzingaro.com/ltc/)*.
+After the five HTML/CSS and JavaScript classes, use all remaining programming class time for Daniel Zingaro's *[Learn to Code by Solving Problems: A Python Programming Primer](https://www.danielzingaro.com/ltc/)*. The instructional target is to guide students through the 25 worked examples across the book's units.
 
 - [Open the Python exercise checklist](https://github.com/hbycwyh2008/Advanced-CS-Data-Structures-and-Algorithms/blob/main/Practice/Learn-to-Code-by-Solving-Problems.md)
 - Use the book's problem-first sequence to build Python fluency, functions, data structures and algorithmic problem-solving.
-- Students apply the class problem-solving process to each assigned task: define the input/output, plan a solution, implement it, test it, iterate and reflect.
+- Students apply the class problem-solving process to each worked example: define the input/output, plan a solution, implement it, test it, iterate and reflect.
 
 ## Apply the browser foundations
 

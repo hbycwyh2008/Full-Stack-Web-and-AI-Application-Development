@@ -43,10 +43,10 @@
 
 网页编程前置阶段使用两门 Coursera 课程：
 
-1. [Scrimba：Learn HTML and CSS](https://www.coursera.org/learn/learn-html-and-css)：M1–M4，学习基础 HTML 与 CSS。
-2. [Scrimba：Learn JavaScript](https://www.coursera.org/learn/learn-javascript)：M1–M3，学习 JavaScript 基础和浏览器交互。
+1. [Scrimba：Learn HTML and CSS](https://www.coursera.org/learn/learn-html-and-css)：M1–M4，最多安排2次课，每次90分钟。
+2. [Scrimba：Learn JavaScript](https://www.coursera.org/learn/learn-javascript)：M1–M3，最多安排3次课，每次90分钟。
 
-学生将技能应用于自己的 Figma 原型。完成 JavaScript 基础后，转入我们整理的 Python 题目练习，以 Daniel Zingaro 的 [Learn to Code by Solving Problems](https://www.danielzingaro.com/ltc/) 为主线。题目清单见 [Python exercise checklist](https://github.com/hbycwyh2008/Advanced-CS-Data-Structures-and-Algorithms/blob/main/Practice/Learn-to-Code-by-Solving-Problems.md)。
+共5次课（7.5小时）。之后剩余的编程课时全部用于 Python 练习，以 Daniel Zingaro 的 [Learn to Code by Solving Problems](https://www.danielzingaro.com/ltc/) 为主线，带学生完成每个单元的书中例题。目标是25个 worked examples，不要求完成整份扩展练习清单。题目索引见 [Python exercise checklist](https://github.com/hbycwyh2008/Advanced-CS-Data-Structures-and-Algorithms/blob/main/Practice/Learn-to-Code-by-Solving-Problems.md)。
 
 本阶段聚焦编程基础与解题，不扩展到进阶前端框架或后端开发。具体课程模块和顺序见[编程基础与 Python 练习路径](../02_Class_Missions/05-javascript-interaction/programming-foundations-path.md)。
 
